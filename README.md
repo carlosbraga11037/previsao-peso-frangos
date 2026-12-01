@@ -17,6 +17,11 @@ O peso médio do frango na hora do abate define a receita do lote. Na base do cl
 
 ## Resultados
 
+| | |
+|---|---|
+| ![R² no teste por modelo](figuras/comparacao_modelos.png) | ![Peso final médio por mês de alojamento](figuras/peso_por_mes.png) |
+| A Random Forest explica cerca de metade da variação. | O mês de alojamento vale cerca de 280 g por ave. |
+
 | Métrica | Valor |
 |---|---|
 | Melhor modelo | Random Forest |
@@ -26,6 +31,12 @@ O peso médio do frango na hora do abate define a receita do lote. Na base do cl
 - **O que mais pesa:** o tipo de instalação e o mês de alojamento, juntos, respondem por cerca de um terço da importância. O programa nutricional pesa cerca de 1%.
 - **Achado central:** lotes alojados em abril chegam a 3,47 kg, contra 3,19 kg no pior mês. São cerca de 280 g por ave só pelo calendário, uma alavanca quase gratuita.
 - **Limite:** cerca de metade da variação depende de fatores que a base não registra, como clima diário, sanidade e manejo fino. O modelo serve para triagem e metas, não para garantir o resultado de cada lote.
+
+## Como executar
+
+1. Coloque a planilha do cliente (`Base_Dados_Modelos_peso.xlsx`) na mesma pasta do notebook. Ela não está aqui por ser do cliente.
+2. Instale as dependências: `pip install pandas numpy scikit-learn matplotlib openpyxl`.
+3. Rode `analise_peso_frangos.ipynb` do início ao fim. As figuras deste README saíram dele e estão em `figuras/`.
 
 ## Arquivos
 
